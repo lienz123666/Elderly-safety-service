@@ -1,0 +1,39 @@
+spring:
+    datasource:
+        url: jdbc:mysql://127.0.0.1:3306/elder_safety?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai&useSSL=false
+        username: root
+        password: 112212
+        driver-class-name: com.mysql.cj.jdbc.Driver
+    mqtt:
+        username: admin
+        password: 123
+        url: tcp://121.40.43.166:1883
+        subClientId: sub_client_id_123
+        subTopic: elder/iot/lamp/line_ext/#
+        pubClientId: pub_client_id_123
+
+    application:
+        name: spring-ai-deepseek-demo
+    ai:
+        openai:
+            api-key: sk-47c42697021a46e69620d4a3921950b8
+            base-url: https://api.deepseek.com
+            chat:
+              options:
+                  model: deepseek-chat
+                  temperature: 0.7
+
+mybatis-plus:
+    configuration:
+        map-underscore-to-camel-case: true
+    global-config:
+        db-config:
+            id-type: auto
+health-metric:
+    retention-days: 7      # 保留最近多少天
+    delete-batch-size: 500 # 每批删除多少条
+    delete-max-batches: 50   # 每次任务最多跑多少批，避免长时间占用
+    cron: "0 0 3 * * ?"      # 每天凌晨3点
+
+server:
+    port: 8080

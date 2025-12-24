@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="43969f3b-3f53-47b2-8d40-bfe9b02091d3" name="更改" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="DefaultGradleProjectSettings">
+    <option name="isMigrated" value="true" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="JUnit5 Test Class" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$/../../" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;lienz123666&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/lienz123666/ppt-report-service.git&quot;,
+    &quot;accountId&quot;: &quot;4f38d399-9c1b-48a1-8d01-75c5354a04dd&quot;
+  }
+}</component>
+  <component name="GradleLocalSettings">
+    <option name="myGradleUserHome" value="$PROJECT_DIR$/../../Develop/repository/gradl_repository" />
+    <option name="projectSyncType">
+      <map>
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/Payment-Platform" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-Echannel-platform/ibss-map-platform/mvno-mapp-hx" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-Echannel-platform/ibss-net-platform/ibss-mvno-sp-tag" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-am-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-am-project/accounts-center" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-billing-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-commons-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-crm-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-customerservices-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-products-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-utils-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/ibss-uip-platform/mvno-uip-openApi" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/mvno-crm-ac/mvno-crm" value="PREVIEW" />
+        <entry key="D:/linzhaowei/1 code-trunk/02-ibss_crm/mvno-uip/mvno-uip-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/Payment-Platform" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-Echannel-platform/ibss-net-platform/ibss-mvno-sp-tag" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-am-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-billing-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-customerservices-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-uip-platform/ibss-uip-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-uip-platform/mvno-uip" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/ibss-uip-platform/mvno-uip-openApi" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/mvno-uip/mvno-uip-project" value="PREVIEW" />
+        <entry key="D:/linzhaowei/code-trunk/02-ibss_crm/sysFrame" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-Echannel-platform/ibss-map-platform/mvno-mapp-hx" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-commons-project" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-crm-project" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-products-project" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-resources-project" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/ibss-center-platform-firststep/ibss-utils-project" value="PREVIEW" />
+        <entry key="$PROJECT_DIR$/../../linzhaowei/code-trunk/02-ibss_crm/mvno-crm-ac/mvno-crm" value="PREVIEW" />
+      </map>
+    </option>
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\mycreate\SSM\apache-maven-3.6.3-bin\apache-maven-3.6.3" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+      </MavenGeneralSettings>
+    </option>
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="jdkForImporter" value="#JAVA_HOME" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProblemsViewState">
+    <option name="selectedTabId" value="CurrentFile" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="36N6qyIHpJqkpiAmpDmpUhRqZAG" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "JUnit.MqttMessageSenderTest.send.executor": "Run",
+    "Maven.Elderly-safety-service [install].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "Spring Boot.MqttDemoApplication.executor": "Run",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "git-widget-placeholder": "<未知>",
+    "kotlin-language-version-configured": "true",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "项目",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "project.propVCSSupport.DirectoryMappings",
+    "vue.rearranger.settings.migration": "true"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="com.bishe.mqtt.service" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Spring Boot.MqttDemoApplication">
+    <configuration name="MqttMessageSenderTest.send" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Elderly-safety-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.bishe.mqtt.service.impl.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.bishe.mqtt.service" />
+      <option name="MAIN_CLASS_NAME" value="com.bishe.mqtt.service.MqttMessageSenderTest" />
+      <option name="METHOD_NAME" value="send" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MqttMessageSenderTest.send" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Elderly-safety-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.bishe.mqtt.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.bishe.mqtt.service" />
+      <option name="MAIN_CLASS_NAME" value="com.bishe.mqtt.service.MqttMessageSenderTest" />
+      <option name="METHOD_NAME" value="send" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MqttDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="Elderly-safety-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.bishe.mqtt.MqttDemoApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.bishe.mqtt.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MqttDemoApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" temporary="true" nameIsGenerated="true">
+      <module name="Elderly-safety-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.bishe.mqtt.MqttDemoApplication" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.bishe.mqtt.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Spring Boot.MqttDemoApplication" />
+        <item itemvalue="JUnit.MqttMessageSenderTest.send" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-9823dce3aa75-a94e463ab2e7-intellij.indexing.shared.core-IU-243.25659.59" />
+        <option value="bundled-js-predefined-d6986cc7102b-1632447f56bf-JavaScript-IU-243.25659.59" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="SvnConfiguration">
+    <configuration>C:\Users\13638\AppData\Roaming\Subversion</configuration>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="43969f3b-3f53-47b2-8d40-bfe9b02091d3" name="更改" comment="" />
+      <created>1757577658632</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1757577658632</updated>
+      <workItem from="1764834880015" duration="5424000" />
+      <workItem from="1764896008710" duration="1860000" />
+      <workItem from="1764898242859" duration="10736000" />
+      <workItem from="1765179050461" duration="5665000" />
+      <workItem from="1765244094936" duration="6886000" />
+      <workItem from="1765353937465" duration="5068000" />
+      <workItem from="1766040433923" duration="2949000" />
+      <workItem from="1766127920692" duration="719000" />
+      <workItem from="1766214820510" duration="540000" />
+      <workItem from="1766215381527" duration="12851000" />
+      <workItem from="1766371862308" duration="10035000" />
+      <workItem from="1766451304637" duration="9839000" />
+      <workItem from="1766538494632" duration="19490000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State>
+              <option name="FILTERS">
+                <map>
+                  <entry key="branch">
+                    <value>
+                      <list>
+                        <option value="master" />
+                      </list>
+                    </value>
+                  </entry>
+                </map>
+              </option>
+            </State>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <ignored-roots>
+      <path value="$PROJECT_DIR$/.." />
+    </ignored-roots>
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="org.eclipse.paho.client.mqttv3.MqttException" package="org.eclipse.paho.client.mqttv3" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
